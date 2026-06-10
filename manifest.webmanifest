@@ -1,0 +1,24 @@
+{
+  "name": "Amor Forecast",
+  "short_name": "Amor",
+  "description": "A romantic weather app made just for her.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#38162d",
+  "theme_color": "#38162d",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

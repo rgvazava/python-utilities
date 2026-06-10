@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#38162d" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Amor Forecast" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta
+      name="description"
+      content="A personal romantic weather app made for a Colombian-Puerto Rican greenhouse scientist, the train where love began, and the family growing now."
+    />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="icons/icon-192.svg" />
+    <link rel="icon" href="icons/icon-192.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Amor Forecast</title>
+  </head>
+  <body>
+    <main class="app-shell" aria-live="polite">
+      <section class="hero-card glass-card">
+        <p class="eyebrow">For her, every morning</p>
+        <h1>Amor Forecast</h1>
+        <p class="hero-copy">
+          A weather love letter for the woman from Colombia and Puerto Rico, the greenhouse keeper of beans, the girl from the German train, and the mamá-to-be growing our next adventure.
+        </p>
+        <div class="hero-actions">
+          <button id="use-location" type="button">Use her weather</button>
+          <button id="demo-weather" type="button" class="secondary">Preview Pullman</button>
+        </div>
+        <form id="city-form" class="city-form">
+          <label for="city-input">Or type a city</label>
+          <div>
+            <input id="city-input" name="city" placeholder="Pullman, San Juan, Bogotá..." autocomplete="address-level2" />
+            <button type="submit" aria-label="Get city weather">Go</button>
+          </div>
+        </form>
+        <p id="status" class="status">Ready when she opens it.</p>
+      </section>
+
+      <section id="forecast-card" class="forecast-card glass-card hidden">
+        <div class="forecast-topline">
+          <span id="place">Pullman</span>
+          <span id="updated">Live</span>
+        </div>
+        <div class="temperature-row">
+          <div>
+            <p class="label">Right now</p>
+            <h2 id="temperature">--°</h2>
+          </div>
+          <div class="weather-orb" id="weather-orb" aria-hidden="true">☀️</div>
+        </div>
+        <p id="condition" class="condition">Waiting for the sky...</p>
+        <div class="metrics-grid">
+          <div><span>Feels</span><strong id="feels-like">--°</strong></div>
+          <div><span>Rain</span><strong id="rain">--</strong></div>
+          <div><span>Wind</span><strong id="wind">--</strong></div>
+          <div><span>Cozy</span><strong id="cozy">--</strong></div>
+        </div>
+      </section>
+
+      <section id="love-card" class="love-card glass-card hidden">
+        <p class="script">Mi amor,</p>
+        <h2 id="love-title">Today's sky has a plan for you.</h2>
+        <p id="love-note"></p>
+        <div class="story-rail" aria-label="Our story milestones">
+          <div><span>🚆</span><p>Germany train</p></div>
+          <div><span>🧳</span><p>Europe to Greece</p></div>
+          <div><span>🌾</span><p>Pullman & WSU beans</p></div>
+          <div><span>🤍</span><p>Our baby coming</p></div>
+        </div>
+      </section>
+
+      <section id="ritual-card" class="ritual-card glass-card hidden">
+        <h2>Her forecast ritual</h2>
+        <article>
+          <span>🌿</span>
+          <div>
+            <h3>Greenhouse blessing</h3>
+            <p id="greenhouse-tip"></p>
+          </div>
+        </article>
+        <article>
+          <span>💃🏽</span>
+          <div>
+            <h3>Caribbean warmth</h3>
+            <p id="caribbean-tip"></p>
+          </div>
+        </article>
+        <article>
+          <span>🕯️</span>
+          <div>
+            <h3>Tonight's date seed</h3>
+            <p id="date-seed"></p>
+          </div>
+        </article>
+      </section>
+
+      <section class="install-card glass-card">
+        <h2>Put it on her iPhone</h2>
+        <ol>
+          <li>Open this page in Safari.</li>
+          <li>Tap <strong>Share</strong>.</li>
+          <li>Tap <strong>Add to Home Screen</strong>.</li>
+        </ol>
+        <p>It installs like an app and keeps a beautiful offline preview if service is spotty.</p>
+      </section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
