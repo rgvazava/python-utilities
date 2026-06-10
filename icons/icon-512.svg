@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Amor Forecast icon">
+  <defs>
+    <linearGradient id="g" x1="54" x2="454" y1="48" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffcf7a"/>
+      <stop offset=".5" stop-color="#f06f8f"/>
+      <stop offset="1" stop-color="#58214a"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="url(#g)"/>
+  <path fill="#fff7e8" d="M256 402c-11-10-130-83-130-187 0-53 41-96 94-96 25 0 48 12 64 32 16-20 39-32 64-32 53 0 94 43 94 96 0 104-119 177-130 187-16 14-40 14-56 0Z"/>
+  <path fill="#2f6d4f" d="M206 232c51-45 115-59 176-35-48 19-75 54-82 104-40-3-72-24-94-69Z" opacity=".88"/>
+  <circle cx="187" cy="165" r="43" fill="#ffd76d"/>
+</svg>
